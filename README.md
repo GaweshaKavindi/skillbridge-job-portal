@@ -1,20 +1,54 @@
-# Skill Bridge Lanka — Job and Internship Portal
-Academic group project · SLIIT · 2026
 
-A recruitment portal concept for connecting applicants with job and internship opportunities, supporting profile management, job postings, applications and interview coordination.
+# SkillBridge Lanka — Job and Internship Portal
 
-## My contribution
+Academic group project | SLIIT | 2026
 
-Epic 4: application tracking, interview scheduling and notifications. The sprint report documents recruiter decisions, interview invitations, candidate responses, rescheduling and application status changes.
+## Overview
 
-## Project materials
+A recruitment portal designed to connect applicants with job and internship opportunities, supporting job postings, applications and interview coordination.
 
-- [Application tracking and interview sequence diagram](design-artifacts/application-tracking-sequence.png)
-- [Application model](source/backend/Application.js)
-- [Application interface](source/frontend/App.js) and [styles](source/frontend/App.css)
+## My Contribution
 
-## Technology
+Epic 4 — Application Tracking, Interview Scheduling and Notifications.
 
-React, Node.js, Express and MongoDB.
+My assigned scope covered:
 
-The source folder contains selected components from the supplied project, not a complete runnable portal. Backend configuration and controllers are not included.
+- Application status management
+- Interview scheduling
+- Candidate responses
+- Interview rescheduling
+- Email notifications
+- Application workflow documentation
+
+## System Design
+
+- [Application Tracking and Interview Sequence Diagram](design-artifacts/application-tracking-sequence.png)
+
+## Source Code
+
+### Backend
+
+- [Application Controller](backend/controllers/applicationController.js)
+- [Application Model](backend/models/Application.js)
+- [Application Routes](backend/routes/applicationRoutes.js)
+- [Database Configuration](backend/config/db.js)
+- [Server](backend/server.js)
+
+### Frontend
+
+- [Application Interface](source/frontend/App.js)
+- [Styles](source/frontend/App.css)
+
+## Technologies
+
+- React
+- Node.js
+- Express.js
+- MongoDB
+- Nodemailer
+
+## Project Structure
+
+Selected source files and design documentation for the application tracking and interview scheduling component. Email configuration uses environment variables.
+
+The component depends on the wider group application for full integration.
